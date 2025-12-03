@@ -1,0 +1,2524 @@
+/*
+Free to use CSS template by Katie (#106445).
+This code may be altered, edited, or re-uploaded. 
+This template may be used to create paid codes (pre-mades and commissions).
+Please do NOT remove this credit, unless your coding becomes unrecognizable from this one! 
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* FONT (From Google Fonts) */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Michroma&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&display=swap');
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* BACKGROUND */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+	background: url('https://iili.io/KR3SoAB.webp')center no-repeat;
+	background-size: cover;
+	 font-family: "Orbitron", sans-serif;
+    font-weight: 600;
+    text-shadow: 3px 2px 10px rgb(153, 217, 238);
+	color: #fff
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* MAIN PANEL */
+
+
+
+
+/* RIGHT SIDE */
+.container.main {
+  position: relative;
+  border: 3px double white;
+  border-radius: 10px;
+  overflow: hidden;
+  background: linear-gradient(
+    270deg,
+    rgba(255, 182, 193, 0.3),
+    rgba(173, 216, 230, 0.3),
+    rgba(144, 238, 144, 0.3),
+    rgba(255, 255, 224, 0.3),
+    rgba(221, 160, 221, 0.3),
+    rgba(255, 182, 193, 0.3)
+  );
+  background-size: 600% 600%;
+  animation: iridescentFlow 10s ease infinite;
+}
+
+
+
+
+@keyframes iridescentFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+
+
+/* LEFT SIDE */
+.col-md-9 {
+  background: none;
+  border-right: none;
+}
+
+
+
+
+/* LEFT SIDE */
+.col-md-9 {
+  background: none;
+  border-right: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* TOPBAR ("Welcome back, ___") */
+
+
+
+
+
+
+
+
+
+
+
+
+.topbar {
+background: linear-gradient(
+    135deg,
+    rgba(12, 18, 48, .5),
+    rgba(25, 43, 94, .5),
+    rgba(76, 59, 112, .5),
+    rgba(147, 77, 121, .5),
+    rgba(210, 107, 143, .5)
+  );
+  color: #fff !important;
+    border: 3px double white;
+  border-radius: 10px !important;
+  background-size: 400% 400%;
+  animation: neonShift 8s ease infinite;
+}
+
+
+
+
+@keyframes neonShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* NAVBAR (Den/Crossroads/Etc.) */
+
+
+
+
+
+
+
+
+.navbar {
+  background: linear-gradient(
+    to right,
+    rgba(255, 105, 180, 0.6),
+    rgba(102, 255, 255, 0.6),
+    rgba(102, 255, 178, 0.6),
+    rgba(255, 255, 153, 0.6),
+    rgba(204, 153, 255, 0.6),
+    rgba(255, 105, 180, 0.6)
+  );
+  background-size: 400% 100%;
+  animation: discoFlow 6s linear infinite;
+  border: 5px double white;
+  border-top: none;
+  color: #fcfcfc;
+  border-radius: 10px;
+  width: 100%;
+}
+
+
+
+
+@keyframes discoFlow {
+  0% {
+    background-position-x: 0%;
+  }
+  100% {
+    background-position-x: 100%;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* NAVBAR BUTTON TEXT COLOR */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.navbar li a {
+      font-family: "Orbitron", sans-serif;
+  font-weight: 400;
+	color: #fff !important
+        
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* NAVBAR BUTTON HOVER */
+
+
+
+
+.navbar li a {
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+
+
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 
+      0 0 5px #fff, 
+      0 0 10px #ff00ff, 
+      0 0 15px #ff00ff, 
+      0 0 20px #ff00ff;
+  }
+  25% {
+    box-shadow: 
+      0 0 5px #fff, 
+      0 0 10px #00ffff, 
+      0 0 15px #00ffff, 
+      0 0 20px #00ffff;
+  }
+  50% {
+    box-shadow: 
+      0 0 5px #fff, 
+      0 0 10px #00ff00, 
+      0 0 15px #00ff00, 
+      0 0 20px #00ff00;
+  }
+  75% {
+    box-shadow: 
+      0 0 5px #fff, 
+      0 0 10px #ffff00, 
+      0 0 15px #ffff00, 
+      0 0 20px #ffff00;
+  }
+}
+.navbar li a:hover {
+  background: url(https://i.pinimg.com/originals/9c/e4/75/9ce47586ff8de373e7a7bda3bd600084.gif) center !important;
+  border-bottom: none;
+  font-family: "Orbitron", sans-serif;
+  font-weight: 900;
+  color: #fbfbfb !important;
+  border-radius: 10px;
+  transform: scale(1.1);
+  text-shadow:
+    0 0 5px #c1fdff,
+    0 0 10px #000,
+    0 0 15px #000;
+  animation: glow 1s infinite alternate, spaceOut 0.6s ease-in-out forwards;
+}
+
+
+
+
+@keyframes spaceOut {
+  0% {
+    letter-spacing: normal;
+  }
+  100% {
+    letter-spacing: 3.4px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* BREADCRUMB (Home / Den) */
+
+
+.breadcrumb {
+	background: rgba(1, 1, 1, 0.5) !important;
+        border: none;
+	border-radius: 10px
+}
+
+/* BREADCRUMB TEXT */
+
+.breadcrumb .active {
+	color: #fff
+}
+
+
+/* CSS CREDIT */
+
+.breadcrumb::after {
+        content: "Template (#106445) | CSS (230272)";
+        color: #fff;
+        position: absolute;
+        right: 13%; /* (This may need adjusting) */
+        z-index: 100
+    }
+
+@media only screen and (max-width: 1199px) and (min-width: 992px)  {
+        .breadcrumb::after {
+            right: 20%
+        }
+    }
+
+
+
+    @media only screen and (max-width: 991px) and (min-width: 768px)  {
+        .breadcrumb::after {
+            right: 20%
+        }
+    }
+
+
+
+    @media only screen and (max-width: 767px) {
+        .breadcrumb::after {
+            right: 22%
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* BOOKMARK BUTTON */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+input.floatright, input.floatright:hover {
+	background: rgba(1, 1, 1, 0.5) !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #000000 !important;    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* SWITCH ACCOUNT BUTTON */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+button.button  {
+	background: rgba(1, 1, 1, 0.5);
+        border: none !important;
+	border-radius: 10px;
+        text-shadow: none !important;
+	color: #fff !important
+}
+button.button {
+  transition: transform 0.3s ease; 
+}
+
+
+
+
+button.button:hover {
+  transform: scale(1.3);
+    background: url('https://i.pinimg.com/originals/8f/86/fd/8f86fd82e687f4b5b38b510517e2ea52.gif')center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ALERTS (ie. "Your lionesses have returned from hunting!") */
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes neonGlow {
+  0% {
+    box-shadow: 0 0 8px red, 0 0 16px orange;
+  }
+  25% {
+    box-shadow: 0 0 8px yellow, 0 0 16px green;
+  }
+  50% {
+    box-shadow: 0 0 8px cyan, 0 0 16px blue;
+  }
+  75% {
+    box-shadow: 0 0 8px violet, 0 0 16px red;
+  }
+  100% {
+    box-shadow: 0 0 8px red, 0 0 16px orange;
+  }
+}
+
+
+
+
+.alert,
+.alert-warning,
+.alert-danger {
+    color: #491717;
+    background: rgba(255, 255, 255, .5);
+  animation: neonRainbow 5s linear infinite, neonGlow 3s linear infinite;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* BIGGEST HEADER ("___"'s DEN) */
+@keyframes flareIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.2) rotate(-15deg);
+    filter: blur(10px) brightness(3);
+    letter-spacing: 40px;
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.2) rotate(2deg);
+    filter: blur(2px) brightness(2);
+    letter-spacing: 10px;
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    filter: blur(0) brightness(1);
+    letter-spacing: normal;
+  }
+}
+
+
+
+
+@keyframes neonTextGlow {
+  0%,
+  100% {
+    text-shadow:
+      0 0 5px #000,
+      0 0 10px red,
+      0 0 20px red;
+  }
+  20% {
+    text-shadow:
+      0 0 5px #000,
+      0 0 10px orange,
+      0 0 20px orange;
+  }
+  40% {
+    text-shadow:
+      0 0 5px #000,
+      0 0 10px lime,
+      0 0 20px lime;
+  }
+  60% {
+    text-shadow:
+      0 0 5px #000,
+      0 0 10px cyan,
+      0 0 20px cyan;
+  }
+  80% {
+    text-shadow:
+      0 0 5px #000,
+      0 0 10px violet,
+      0 0 20px violet;
+  }
+}
+
+
+
+
+h1 {
+  color: #eae5e5;
+  font-size: 90px;
+  text-align: center;
+  font-family: "Orbitron", sans-serif;
+
+
+
+
+  animation:
+    flareIn 1.8s ease-out forwards,
+    neonTextGlow 2.5s linear infinite;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* MEDIUM HEADER */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+h2 {
+	color: #fff;
+	font-size: 24px;
+	text-align: center
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* SMALL HEADER */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+h3 {
+	color: #fff !important;
+    
+	font-size: 14px !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* RIGHT SIDE PANEL HEADER */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.sidebar h3 {
+	color: #f9f9f9 !important;
+        font-size: 26px !important;
+         font-family: "Michroma", sans-serif;
+}
+
+
+
+
+
+
+
+
+.panel {
+  position: relative;
+  background: url(https://iili.io/Kz3IXUu.gif)!important;
+  color: #fff;
+  border-radius: 10px;
+  z-index: 0;
+  padding: 1em;
+  overflow: hidden;
+}
+
+
+
+
+
+
+
+
+.panel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 3px;
+  background: linear-gradient(
+    60deg,
+    #ff76ff,
+    #8efff5,
+    #7dff7d,
+    #ffe97d,
+    #ff7d7d,
+    #d07dff,
+    #ff76ff
+  );
+  background-size: 300% 300%;
+  animation: neonBorder 1s linear infinite;
+  border-radius: 10px;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 1;
+}
+
+
+
+
+
+
+
+
+@keyframes neonBorder {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ENERGY BAR BACKGROUND */
+.progress {
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000 !important;
+	border-radius: 10px !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.progress-bar {
+  background: linear-gradient(
+    135deg,
+    #0C1230,
+    #192B5E,
+    #4C3B70,
+    #934D79,
+    #D26B8F
+  );
+  color: #fff !important;
+  border-radius: 10px !important;
+  background-size: 400% 400%;
+  animation: neonShift 8s ease infinite;
+}
+
+
+
+
+@keyframes neonShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ENERGY BAR TEXT */
+.progress div {
+	color: #fff !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* CHAT */
+
+
+
+
+
+
+
+
+.s-chat-message:nth-child(even), 
+.s-chat-message:nth-child(odd) {
+    background: url('https://iili.io/KINUWib.gif') no-repeat center center fixed;
+    background-size: cover;
+    color: #FFF !important;
+    border: none !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.s-chat-message__pinned /* Pinned Message */ {
+	background: rgba(1, 1, 1, 0.5) !important;
+        color: #fff !important;
+	border: none !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.s-chat-message_timestamp /* Timestamps */ {
+	color: #acf9fc !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+div#chatMessageContainer {
+	border: none !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+button#label_currentChannel /* Channel Button ie. Main, Sales */ {
+	background: rgba(1, 1, 1, 0.5) !important;
+        color: #fff !important;
+	border: none !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* LION INFO TABLE (Level, Stats, Territory Count, Etc.) */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* PANEL BACKGROUND COLOR */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.table {
+  position: relative;
+  background: url('https://iili.io/KTaUCmJ.webp') center no-repeat;
+  background-size: cover;
+  border-radius: 10px;
+  border-collapse: separate;
+  z-index: 1;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.3), 
+              0 0 40px rgba(138, 43, 226, 0.3),
+              0 0 60px rgba(255, 0, 255, 0.2);
+}
+
+.table::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 2px;
+  background: linear-gradient(270deg,
+    #00ffff,
+    #8a2be2,
+    #ff00ff,
+    #e0a9ff,
+    #7df9ff,
+    #ff4ecd,
+    #9dffff
+  );
+  background-size: 400% 400%;
+  animation: neonBorder 10s linear infinite;
+  border-radius: 10px;
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: 2;
+  pointer-events: none;
+}
+
+
+/* HEADERS COLOR (King Name + Title, "There are _ lions with mutations in _'s pride.") */
+
+
+.top,
+.bottom,
+th {
+  position: relative;
+  background: rgba(1, 1, 1, 0) !important;
+  color: #FFF !important;
+  border-radius: 10px;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.top::before,
+.bottom::before,
+th::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 10px;
+  background: linear-gradient(135deg,
+    rgba(12, 18, 48, 0.7),
+    rgba(25, 43, 94, 0.7),
+    rgba(76, 59, 112, 0.7),
+    rgba(147, 77, 121, 0.7),
+    rgba(210, 107, 143, 0.7)
+  );
+  background-size: 400% 400%;
+  animation: gradientLoop 5s ease infinite;
+}
+@keyframes gradientLoop {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+
+
+
+td.bottom a {
+  text-decoration: none !important;
+}
+
+
+/* Color behind "Level, Stats, Branch, Territory" etc. */
+
+
+.inner-table .left {
+	background: rgba(234, 229, 229, .5) !important;
+        color: #2e2a2b;
+    text-shadow: 3px 2px 10px #fff;
+	border-radius: 10px!important;
+}
+
+
+
+/* Color behind the number of all of the things above */
+
+.inner-table .right {
+	background: none;
+	border-radius: 10px !important
+}
+
+
+td.right {
+	border-radius: 10px !important
+}
+
+/* IGNORE */
+.right_odd {
+	background: none !important
+}
+
+/* Affects the color behind "_ Unsorted", "_ Pregnant Lionesses", "View Pride Overview", and cave/mound names */
+
+.cave-grid,
+.mound-grid {
+    background: url('https://iili.io/KTcVog4.webp');
+  border: 0 solid rgba(0, 255, 255, 0);
+  border-radius: 10px !important;
+  transition: border 0.1s ease, background 0.4s ease;
+}
+.cave-grid:hover,
+.mound-grid:hover {
+  background: url('https://iili.io/KR3bJGR.gif') center;
+  background-size: cover;
+  border-width: 5px;
+  border-style: double;
+  border-radius: 10px !important;
+  animation: borderColorLoop 1s linear infinite;
+}
+
+@keyframes borderColorLoop {
+  0%   { border-color: #d07dff; }
+  20%  { border-color: #c1fdff; }
+  40%  { border-color: rgb(255, 40, 105); }
+  60%  { border-color: rgb(147, 77, 121); }
+  80%  { border-color: rgb(210, 107, 143); }
+  100% { border-color: rgb(253, 255, 186); }
+}
+
+
+
+/* FEED ALL, PLAY ALL */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.feature {
+	background: #934d7985 !important;
+	color: #fff !important;
+	border: 5px double #fff !important;
+	border-radius: 10px !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* "King Dynasty, Pride Dynasty, Achievements, Showcase" Panels */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.feature,
+div.left {
+	background: url(https://iili.io/Kz3IXUu.gif);
+	border: none;
+	border-radius: 10px !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Block of color behind "Territory Description, Player Name, Avatar URL" etc. */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.table .left {
+	background: rgba(1, 1, 1, 0.5);
+        border-radius: 10px
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Color behind the content of the elements listed above */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+input,
+select,
+textarea {
+	background: rgba(255, 253, 253, .7) !important;
+	border: none !important;
+	border-radius: 10px !important;
+	color: #110202 !important;
+	box-shadow: none !important;
+	text-shadow: none !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ACCOUNT OPTIONS PANELS  (Friend Requests Toggles, etc.) */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.item-header {
+	background: rgba(255, 255, 255, .5) !important;
+	color: #fff  !important;
+	border-radius: 10px !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.item {
+	background: rgba(1, 1, 1, 0.5) !important;
+	border: none !important;
+	border-radius: 10px !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ACCOUNT OPTIONS ON/OFF TOGGLE SWITCH */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+div.slider.round /* Background */ {
+	background: #000000 !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+div.slider.round::before /* Circle Part */ {
+	background: #000000 !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Copyright, Terms of Service, CoC, etc. */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+div.container.footer.center.white.visible-lg.visible-md.visible-sm, div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
+        color: #000000 !important;
+        text-shadow: none !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* LINK COLOR */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+a:link,
+a:visited {
+	color: #ffffff !important
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* LINK HOVER COLOR */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+a:hover {
+    font-family: "Orbitron", sans-serif;
+    font-weight:900;
+  
+	color: #ffffff !important
+        
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* BOX CONTAINER */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.boxcontainer {
+	background: none;
+	height: auto;
+	padding: 0px;
+	justify-content: center;
+	display: flex
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* BOXES */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.smallbox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 150px;
+	width: 28.4%;
+	overflow: auto
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.mediumbox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 150px;
+	width: 43.8%;
+	overflow: auto
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.largebox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 150px;
+	width: 90%;
+	overflow: auto
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* HOVER BOXES */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.smallhoverbox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 50px;
+	width: 28.4%;
+	overflow: auto;
+        transition: 3s
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.smallhoverbox:hover {
+	height: 150px;
+	width: 28.4%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.mediumhoverbox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 50px;
+	width: 43.8%;
+	overflow: auto;
+        transition: 3s
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.mediumhoverbox:hover {
+	height: 150px;
+	width: 43.8%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.largehoverbox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 150px;
+	width: 90%;
+	overflow: auto;
+        transition: 3s
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.largehoverbox:hover {
+	height: 150px;
+	width: 90%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* SCROLL BAR */
+
+/* WIDTH */
+
+::-webkit-scrollbar {
+	width: 10px
+}
+
+/* BACKGROUND */
+
+::-webkit-scrollbar-track {
+	background: #ffffff
+}
+
+/* "THUMB" */
+
+::-webkit-scrollbar-thumb {
+	background: #000000;
+	border-radius: 0px
+}
+
+
+
+/* LION AND USER AVATAR OPACITY */
+
+
+div#lion_image {
+	opacity: 1
+}
+
+table#player img {
+	opacity: 1
+}
+
+
+/* CIRCULAR LION AND USER AVATAR */
+
+
+/*code by hok-z #170947*/
+#lion_image:after {
+content:url("https://iili.io/KT3PQX2.png");
+position:absolute;
+	left: 0px;
+	top: 15px;
+}
+
+div#lion_image {
+	border-radius: 0% !important;
+	overflow: hidden;
+	margin-top: 15px; /* May need adjusting */
+	margin-left: 12px /* May need adjusting */
+}
+f
+table#player img {
+	border-radius: 50% !important;
+	overflow: hidden
+}
+
+/* LIODEN LOGO REPLACER */
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+	content: url('https://iili.io/KT0moF9.gif');
+    position: relative;
+    left: 20px;
+    top: 25px;
+}
+
+
+/* CAVE / MOUND IMAGES */
+
+
+div.cave-grid>img /* Pregnant Lionesses */ {
+	content: url('https://i.pinimg.com/originals/9a/02/f1/9a02f1d620d4a65bee197a69ee1d6a1b.gif')!important;
+        height: 220px;
+    width: 250px;
+    
+}
+
+
+a[href$="466079"]>div.cave-grid>img {
+	content: url('https://i.pinimg.com/originals/8a/a0/70/8aa07075095c7b5f9239a98e14fc8c88.gif') !important
+}
+
+a[href$="494237"]>div.cave-grid>img {
+	content: url('https://i.pinimg.com/originals/ee/43/72/ee43723798e216f7db679c2d11326dcd.gif') !important
+}
+
+a[href$="496840"]>div.cave-grid>img {
+	content: url('https://i.pinimg.com/originals/61/a4/df/61a4dfe8ba71290261379c6455165bf1.gif') !important
+}
+
+a[href$="473307"]>div.cave-grid>img {
+	content: url('https://i.pinimg.com/originals/3a/b7/96/3ab796d7086d586e5574d874585c5f22.gif') !important
+}
+
+a[href$="497262"]>div.cave-grid>img {
+	content: url('https://i.pinimg.com/originals/1b/91/ba/1b91ba4c8bdd30112a0848e97e0f118d.gif') !important
+}
+
+a[href$="lionoverview.php?id=524026"]>div.cave-grid>img /* Pride Overview */ {
+	content: url('https://i.pinimg.com/originals/a4/6b/ad/a46bad863c5476d631c2d218289d5a4e.gif') !important
+}
+
+
+
+a[href$="unsorted.php?id=524026"]>div.cave-grid>img /* Unsorted */ {
+	content: url('https://i.pinimg.com/originals/84/3a/da/843ada58c8564439357a6e368b242c39.gif') !important
+}
+
+.mound-grid img /* Mound(s) */ {
+	background: url("IMAGE URL");
+	width: 0;
+	height: 0;
+	padding-top: 80px;
+	padding-right: 130px
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* MAKES BOXES/DESCRIPTION SHOW ON MOBILE */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 767px) {
+        .container.main .hidden-xs {
+            display: block !important;
+        }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+	display: block !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (min-width: 1200px) {
+		div.quote {
+			width: 790px;
+		}
+	}
+
+/* Codes made by Pandora #144118 and Kat .:Red Lion of Voltron:. #94329 
+Codes may be edited, used in commissions or for personal use
+Please do not remove credit
+*/
+ 
+/* KING DYNASTY */
+img[src$="ancestors.png"] {
+    content:url('https://biscuit.crd.co/assets/images/gallery46/54352049.gif?v=ca0f6e9d')!important;
+    width:185px!important;
+ 
+}
+ 
+/* PRIDE DYNASTY */
+img[src$="ancestorsfem.png"] {
+    content:url('https://biscuit.crd.co/assets/images/gallery46/54352049.gif?v=ca0f6e9d')!important;
+    width:185px!important;
+ 
+}
+ 
+/* ACHIEVMENTS */
+img[src$="achievements.png"] {
+    content:url('https://biscuit.crd.co/assets/images/gallery46/54352049.gif?v=ca0f6e9d')!important;
+    width:185px!important;
+ 
+}
+ 
+/* SHOWCASE */
+img[src$="showcase.png"] {
+    content:url('https://biscuit.crd.co/assets/images/gallery46/54352049.gif?v=ca0f6e9d')!important;
+    width:185px!important;
+ 
+}
+/* SHOWCASE */
+img[src$="beetlebook.png"] {
+    content:url('https://biscuit.crd.co/assets/images/gallery46/54352049.gif?v=ca0f6e9d')!important;
+    width:185px!important;
+ 
+}
+ 
+/* GB/SB ICONS */
+ 
+/* GOLD BEETLE */
+img[src$="gold.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* SILVER BEETLE */
+img[src$="silver.png"] {
+    content:url('https://iili.io/KT13Qu1.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* EVENT CURRENCY */
+ 
+/* JAN */
+img[src$="dermestid.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* FEB */
+img[src$="heartshell.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* MARCH */
+img[src$="beetlerhino.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* APRIL */
+img[src$="easteregg.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+ 
+/* MAY */
+img[src$="beetlemant.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* JUNE */
+img[src$="khepri.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* JULY MS */
+img[src$="shard.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* JULY AC */
+img[src$="axion.png"] {
+    content:url('https://iili.io/KT1FVN1.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* AUG CB */
+img[src$="beetlecarrion.png"] {
+    content:url('https://iili.io/KT1FVN1.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* AUG DB */
+img[src$="bone.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* SEPT JB */
+img[src$="beetlejewel.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* SEPT ET */
+img[src$="eldritch.png"] {
+    content:url('https://iili.io/KT1FVN1.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* OCT BB */
+img[src$="beetleblood.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* OCT NF */
+img[src$="nephelinefeather.png"] {
+    content:url('https://iili.io/KT1FVN1.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* OCT DS */
+img[src$="demonicscale.png"] {
+    content:url('https://iili.io/KT1FVN1.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* NOV */
+img[src$="scarabbeetle.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* DEC */
+img[src$="stinkbug.png"] {
+    content:url('https://iili.io/KT1q3AB.gif')!important;
+    width:20px!important;
+ 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
